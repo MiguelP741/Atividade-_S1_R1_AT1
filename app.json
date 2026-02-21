@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "S1_R1_AT1",
-    "slug": "S1_R1_AT1",
+    "name": "Roblox",
+    "slug": "Roblox",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/67d19204e147e4a26e7e522c-1741787715696.jpeg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -17,13 +17,13 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/Roblox+Background.jpg",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/67d19204e147e4a26e7e522c-1741787715696.jpeg"
     }
   }
 }
